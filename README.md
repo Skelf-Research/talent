@@ -11,7 +11,9 @@ Everyone listed here has had at least one pull request merged in a public [Skelf
 ## Directory
 
 <!-- directory:start -->
-_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+| | Who | What they do | Availability | Areas | Merged PRs |
+|---|---|---|---|---|---|
+| <img src="https://github.com/shubhansh13.png?size=96" width="40" height="40" alt="shubhansh13"> | [Shubhansh Beohar](people/shubhansh13.md) · [@shubhansh13](https://github.com/shubhansh13) | Python developer for automation and small fixes in open-source tools | Open to offers · part-time, contract · remote | Python, automation, web apps, testing | [2](https://github.com/search?q=org%3ASkelf-Research+is%3Apublic+is%3Apr+is%3Amerged+author%3Ashubhansh13&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
