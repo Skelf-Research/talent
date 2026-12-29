@@ -18,7 +18,8 @@ I write and test small, focused fixes for Python projects: regression tests, edg
 ## Proof of work
 
 - [mdcrawl #26](https://github.com/Skelf-Research/mdcrawl/pull/26) — tests covering the remaining `html_to_markdown` selection rules, including when a converter should pick a single article and when it should keep both.
-- Fourteen merged pull requests across public open-source projects as of 28 December 2026.
+- [MDAnalysis UserGuide #464](https://github.com/MDAnalysis/UserGuide/pull/464) — corrected the RMSD example's time-unit labels and charge-weighting explanation.
+- Fifteen merged pull requests across public open-source projects as of 29 December 2026.
 
 ## Experience
 
